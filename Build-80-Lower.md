@@ -1,0 +1,1 @@
+The fire control pocket can be verified by completing your build with a AR15 or DPMS LR308 [stock kit] (https://www.ghostguns.com/search?tag=stocks), a [complete upper] (https://www.ghostguns.com/search?tag=uppers), and a [lower parts kit LPK] (https://www.ghostguns.com/search?tag=LPK) from [Ghost Guns] (https://www.ghostguns.com).
