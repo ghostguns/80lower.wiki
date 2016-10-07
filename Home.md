@@ -1,1 +1,1 @@
-Welcome to the 80lower wiki!
+This guide is designed to help you machine your [80% lower] (https://www.ghostguns.com/search?tag=lowers) using our Universal CNC G-Code to mill out the FCP Fire Control Pocket of your [AR15] (https://www.ghostguns.com/home/10-ar15-80-percent-lower-receiver.html) or [DPMS 308] (https://www.ghostguns.com/home/9-308-80-percent-lower-receiver.html) unfinished receiver.
